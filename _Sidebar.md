@@ -1,0 +1,1 @@
+![](https://gat.network/wp-content/uploads/2022/01/gat-ecosystem.png "gat-ecosystem")
